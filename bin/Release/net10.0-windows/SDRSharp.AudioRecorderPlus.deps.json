@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SDRSharp.AudioRecorderPlus/1.0.0": {
+        "runtime": {
+          "SDRSharp.AudioRecorderPlus.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SDRSharp.AudioRecorderPlus/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
